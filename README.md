@@ -1,6 +1,6 @@
 # PayPulse AI: which UPI app fails, when, and why
 
-**Live:** [piku020505.github.io/paypulse-ai](https://piku020505.github.io/paypulse-ai/) shows the day as a 3D night market: one pillar per hour, app kiosks, failure causes and risk tiers, with a clock you can scrub. The earlier status page is at [/explorer.html](https://piku020505.github.io/paypulse-ai/explorer.html). Rebuild with `python page/build.py`.
+**Live:** [tanishka9087.github.io/paypulse-ai](https://tanishka9087.github.io/paypulse-ai/) shows the day as a 3D night market: one pillar per hour, app kiosks, failure causes and risk tiers, with a clock you can scrub. The earlier status page is at [/explorer.html](https://tanishka9087.github.io/paypulse-ai/explorer.html). Rebuild with `python page/build.py`.
 
 A reliability dashboard for UPI payments. It answers four questions an ops or product team would ask:
 
@@ -59,4 +59,6 @@ The React dashboard described in `walkthrough.md` is not included in this repo; 
 
 ---
 
-*Author: Pravin Kumar Mahato*
+### Attribution
+- **Original project:** [Pravin Kumar Mahato (`piku020505`)](https://github.com/piku020505/paypulse-ai)
+- **Repository organization, security hardening & deployment:** [tanishka9087](https://github.com/tanishka9087)
